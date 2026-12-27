@@ -1,0 +1,33 @@
+{
+ "n": 4980,
+ "name": "Applied Minimalism Planner",
+ "function": "Local applied minimalism planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#118ab2",
+ "layout": "grid",
+ "port": 49800,
+ "defaults": [
+  32.0,
+  8.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned minimalist corners",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"24\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\"/><path d=\"M24 100 h72\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
